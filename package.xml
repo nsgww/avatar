@@ -10,6 +10,8 @@
   <system_depend>libyaml-cpp-dev</system_depend>
   <system_depend>python3-dev</system_depend>
   <system_depend>pybind11-dev</system_depend>
+  <system_depend>python3-pybind11</system_depend>
+  <system_depend>python3-setuptools</system_depend>
   <system_depend>python3-numpy</system_depend>
   <system_depend>python3-yaml</system_depend>
   <system_depend arch="riscv64">spacemit-onnxruntime</system_depend>
