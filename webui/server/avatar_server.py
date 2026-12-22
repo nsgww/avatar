@@ -42,8 +42,11 @@ from pydantic import BaseModel
 
 # --- Configuration (environment variables) ---------------------------------
 
+# webui/server/avatar_server.py -> webui -> repository root; resolves the
+# shipped configs no matter which working directory uvicorn starts from.
+REPO_ROOT = Path(__file__).resolve().parents[2]
 WORKER = os.environ.get("AVATAR_WORKER") or shutil.which("avatar_worker") or ""
-CONFIG_DIR = Path(os.environ.get("AVATAR_CONFIG_DIR", "configs"))
+CONFIG_DIR = Path(os.environ.get("AVATAR_CONFIG_DIR", REPO_ROOT / "configs"))
 MODELS_DIR = Path(os.environ.get("AVATAR_MODELS_DIR", "~/.cache/models/avatar")).expanduser()
 ASSETS_DIR = Path(os.environ.get("AVATAR_ASSETS_DIR", "~/.cache/assets/avatar")).expanduser()
 DATA_DIR = Path(os.environ.get("AVATAR_DATA_DIR", "~/.cache/avatar-webui")).expanduser()

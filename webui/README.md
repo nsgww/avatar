@@ -28,12 +28,12 @@ pip install -r server/requirements.txt
 
 # 配置（均有默认值）：
 #   AVATAR_WORKER       avatar_worker 可执行文件路径，默认从 PATH 查找
-#   AVATAR_CONFIG_DIR   人物配置目录，默认 ./configs
+#   AVATAR_CONFIG_DIR   人物配置目录，默认 <仓库根>/configs
 #   AVATAR_MODELS_DIR   模型目录，默认 ~/.cache/models/avatar
 #   AVATAR_ASSETS_DIR   素材目录，默认 ~/.cache/assets/avatar
 #   AVATAR_DATA_DIR     任务/结果目录，默认 ~/.cache/avatar-webui
 #   AVATAR_RENDER_FPS   渲染进度估算帧率，默认 25
-python3 -m uvicorn server.avatar_server:app --host 0.0.0.0 --port 8765
+python3 -m uvicorn webui.server.avatar_server:app --host 0.0.0.0 --port 8765
 ```
 
 `webui/dist` 存在时（先 `npm run build`），同一进程也会托管前端页面，浏览器直接访问 `http://<K3板IP>:8765` 即可。
