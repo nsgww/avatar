@@ -13,9 +13,6 @@
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
   },
-  "optionalDependencies": {
-    "@rolldown/binding-wasm32-wasi": "^1.5.1"
-  },
   "devDependencies": {
     "@types/node": "^26.6.12",
     "@types/react": "^19.3.4",
@@ -23,6 +20,6 @@
     "@vitejs/plugin-react": "^6.3.1",
     "oxlint": "^1.98.0",
     "typescript": "~7.1.2",
-    "vite": "^8.4.5"
+    "vite": "^7.3.0"
   }
 }
